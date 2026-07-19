@@ -1,0 +1,101 @@
+/* ===========================
+BACKGROUND
+=========================== */
+
+.stApp{
+background:linear-gradient(135deg,#0f172a,#1e293b,#111827);
+color:white;
+}
+
+/* Hide Streamlit Menu */
+
+#MainMenu{
+visibility:hidden;
+}
+
+footer{
+visibility:hidden;
+}
+
+header{
+visibility:hidden;
+}
+
+/* Title */
+
+.title{
+text-align:center;
+font-size:50px;
+font-weight:800;
+color:white;
+margin-top:20px;
+}
+
+.subtitle{
+text-align:center;
+font-size:18px;
+color:#CBD5E1;
+margin-bottom:30px;
+}
+
+/* Cards */
+
+.card{
+background:rgba(255,255,255,0.08);
+padding:25px;
+border-radius:20px;
+backdrop-filter:blur(12px);
+border:1px solid rgba(255,255,255,0.1);
+margin-top:20px;
+}
+
+/* Buttons */
+
+.stButton>button{
+
+width:100%;
+
+height:55px;
+
+border-radius:15px;
+
+background:#2563EB;
+
+color:white;
+
+font-size:20px;
+
+font-weight:bold;
+
+border:none;
+}
+
+.stButton>button:hover{
+
+background:#1D4ED8;
+
+}
+
+/* File uploader */
+
+[data-testid="stFileUploader"]{
+
+background:rgba(255,255,255,.05);
+
+border-radius:15px;
+
+padding:20px;
+
+}
+
+/* Metrics */
+
+[data-testid="metric-container"]{
+
+background:rgba(255,255,255,.08);
+
+border-radius:15px;
+
+padding:15px;
+
+}
