@@ -2,3 +2,6 @@ streamlit
 google-genai
 python-dotenv
 PyPDF2
+plotly
+reportlab
+pandas
