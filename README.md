@@ -94,7 +94,7 @@ AI-Resume-Analyzer-Pro/
 ### 1. Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/AI-Resume-Analyzer-Pro.git
+git clone https://github.com/abhijit384/AI-Resume-Analyzer-Pro.git
 ```
 
 ---
@@ -256,7 +256,7 @@ B.Tech Computer Science & Engineering
 
 GitHub: https://github.com/abhijit384
 
-LinkedIn: *(Add your LinkedIn profile here)*
+LinkedIn: https://www.linkedin.com/in/abhijit-bhattacharjya
 
 ---
 
